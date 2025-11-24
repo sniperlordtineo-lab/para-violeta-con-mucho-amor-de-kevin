@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Para Violeta con Mucho Amor de Kevin</title>
+
+<style>
+    body {
+        margin: 0;
+        background: radial-gradient(circle, #2b003a, #000);
+        overflow: hidden;
+        font-family: 'Times New Roman', serif;
+        color: #ff66d9;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 40px;
+        font-size: 45px;
+        animation: brillo 3s infinite alternate;
+        letter-spacing: 3px;
+    }
+
+    @keyframes brillo {
+        0% { text-shadow: 0 0 10px #ff66d9; }
+        100% { text-shadow: 0 0 30px #ff0099; }
+    }
+
+    .rosa {
+        position: absolute;
+        width: 120px;
+        opacity: 0.85;
+        animation: flotar 6s infinite ease-in-out;
+    }
+
+    @keyframes flotar {
+        0% { transform: translateY(0px) scale(1); }
+        50% { transform: translateY(-30px) scale(1.1); }
+        100% { transform: translateY(0px) scale(1); }
+    }
+</style>
+</head>
+
+<body>
+
+<h1>🌹 Para Violeta con Mucho Amor de Kevin 🌹</h1>
+
+<script>
+    // Generar rosas animadas
+    function crearRosas() {
+        for (let i = 0; i < 12; i++) {
+            let rosa = document.createElement("img");
+            rosa.src = "https://i.imgur.com/1MZ8H1G.png"; // Rosa rosada PNG
+            rosa.classList.add("rosa");
+
+            rosa.style.left = Math.random() * 90 + "%";
+            rosa.style.top = Math.random() * 80 + "%";
+            rosa.style.animationDuration = (5 + Math.random() * 4) + "s";
+            rosa.style.transform = "rotate(" + (Math.random() * 360) + "deg)";
+
+            document.body.appendChild(rosa);
+        }
+    }
+
+    crearRosas();
+</script>
+
+</body>
+</html>
